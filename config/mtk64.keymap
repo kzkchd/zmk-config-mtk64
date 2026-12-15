@@ -14,7 +14,7 @@
     quick-tap-ms = <0>;
 };
 
-&mkp_input_listener { input-processors = <&zip_aml 6 5000>; };
+&mkp_input_listener { input-processors = <&zip_aml 6 1n000>; };
 
 / {
     behaviors {
